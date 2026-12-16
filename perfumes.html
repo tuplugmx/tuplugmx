@@ -47,6 +47,9 @@ header p{color:var(--muted);margin:0;max-width:52ch}
 .search{margin-top:22px;position:relative;max-width:560px}
 .search input{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--fg);border-radius:999px;padding:15px 18px 15px 48px;font:600 1rem var(--display)}
 .search input::placeholder{color:var(--muted)}
+.hint{margin-top:14px;max-width:560px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:.9rem;color:var(--muted)}
+.hint-wa{color:#25d366;font-weight:800;text-decoration:none;white-space:nowrap}
+.hint-wa:hover{text-decoration:underline}
 .search input:focus{outline:none;border-color:var(--red)}
 .search svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
 
@@ -172,6 +175,7 @@ footer a{color:var(--fg)}
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <input id="q" type="search" placeholder="Busca un perfume, un aroma o en cuál se inspira (ej. Sauvage, vainilla)" autocomplete="off" aria-label="Buscar perfume">
     </label>
+    <div class="hint"><span>¿No ves tu perfume? Tenemos muchos más. Pregúntanos y te lo cotizamos.</span><a class="hint-wa" href="https://wa.me/522207817553?text=Hola%20TuPlug%2C%20busco%20un%20perfume%20que%20no%20vi%20en%20el%20cat%C3%A1logo%3A%20" target="_blank" rel="noopener">Preguntar por WhatsApp →</a></div>
   </div>
 </header>
 
