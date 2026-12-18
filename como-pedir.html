@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cómo pedir · TuPlugMx</title>
+<meta name="description" content="Pide tu perfume en 5 pasos: búscalo en el catálogo, agrégalo al carrito, llena tus datos y envíanos tu pedido por WhatsApp.">
+<meta name="theme-color" content="#0c0b0b">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TuPlugMx">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Cómo pedir · TuPlugMx">
+<meta property="og:description" content="Pide tu perfume en 5 pasos: búscalo en el catálogo, agrégalo al carrito, llena tus datos y envíanos tu pedido por WhatsApp.">
+<meta property="og:url" content="https://tuplugmx.com/como-pedir.html">
+<meta property="og:image" content="https://tuplugmx.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TuPlugMx · Perfumes árabes y de diseñador 100% originales">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,600;62..125,800;62..125,900&family=Instrument+Serif:ital@1&display=swap">
+<style>
+/* Layout: same dark storefront as the home page — sticky pill nav, compact hero with search, sticky filter bar, responsive product grid */
+:root{
+  --bg:#0c0b0b; --panel:#171515; --panel-2:#1f1c1c; --line:#2c2827;
+  --fg:#f4f0ee; --muted:#9a918e; --red:#ee2b24; --red-soft:#ff6a63; --card:#fbfaf8;
+  --display:"Archivo","Arial Black","Helvetica Neue",sans-serif;
+  --serif:"Instrument Serif",Georgia,serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--display);font-size:16px;line-height:1.5;margin:0;overflow-x:hidden}
+.pad{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+a{color:inherit}
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--red)}
+.bgfx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.bgfx .blob{position:absolute;width:46vmax;height:46vmax;border-radius:50%;filter:blur(70px);opacity:.18;background:radial-gradient(closest-side,var(--red),transparent);animation:blob 28s ease-in-out infinite}
+@keyframes blob{0%,100%{transform:translate(-10vw,-6vh)}50%{transform:translate(40vw,40vh)}}
+.strip,.nav,header,main,footer,section{position:relative;z-index:1}
+.strip{background:var(--red);color:#fff;text-align:center;font-size:.7rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;padding-block:8px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;padding-block:10px}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1180px;margin:0 auto;background:rgba(23,21,21,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 14px}
+.nav img{height:38px;width:auto;display:block}
+.nav-r{display:flex;align-items:center;gap:6px}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;text-decoration:none;font-weight:800;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;padding:12px 18px;line-height:1;transition:transform .15s ease,background .15s ease,border-color .15s;border:0;cursor:pointer;font-family:inherit}
+.pill.red{background:var(--red);color:#fff}
+.pill.red:hover{background:var(--red-soft);transform:translateY(-1px)}
+.pill.ghost{border:1px solid var(--line);color:var(--fg);background:transparent}
+.pill.ghost:hover{border-color:var(--fg)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+
+header h1{font-weight:900;font-stretch:88%;font-size:clamp(2.6rem,9vw,5.4rem);line-height:.88;letter-spacing:-.02em;margin:12px 0 14px;text-transform:uppercase}
+header h1 em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;color:var(--red);font-size:1.05em;letter-spacing:0}
+header p{color:var(--muted);margin:0;max-width:52ch}
+
+
+header{padding-block:40px 6px}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:24px 0 6px}
+.quick a{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:12px;text-decoration:none;display:flex;flex-direction:column;gap:4px}
+.quick a:hover{border-color:var(--red)}
+.quick i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:900;font-size:.8rem}
+.quick b{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;line-height:1.2}
+main{padding-block:14px 20px}
+.step{scroll-margin-top:90px;display:grid;grid-template-columns:1fr 300px;gap:28px;align-items:center;border:1px solid var(--line);background:var(--panel);border-radius:24px;padding:26px;margin-bottom:14px}
+.step .n{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;font-weight:900;margin-bottom:12px}
+.step h2{font-weight:900;font-stretch:90%;text-transform:uppercase;font-size:clamp(1.4rem,4vw,2rem);line-height:1;margin:0 0 10px;letter-spacing:-.01em}
+.step h2 em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;color:var(--red)}
+.step p,.step li{color:#d9d2cf;max-width:56ch}
+.step p{margin:0 0 8px}
+.step ul{margin:6px 0 0;padding-left:20px}.step li{margin-bottom:6px}.step li::marker{color:var(--red)}
+.step b{color:var(--fg)}
+.tip{display:block;margin-top:10px;font-size:.88rem;color:var(--muted)}
+.tip a,.step a.lnk{color:var(--red-soft)}
+.phone{width:100%;max-width:280px;justify-self:center;border-radius:30px;border:6px solid #2a2626;background:#000;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.phone img{display:block;width:100%;height:auto}
+.after{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 14px}
+.after .c{border:1px solid var(--line);background:var(--panel);border-radius:20px;padding:22px}
+.after .c .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:900;margin-bottom:10px}
+.after h3{margin:0 0 8px;font-weight:900;text-transform:uppercase;font-size:1.05rem;letter-spacing:.02em}
+.after p,.after li{color:#d9d2cf;font-size:.95rem}
+.after p{margin:0 0 6px}.after ul{margin:4px 0 0;padding-left:18px}.after li::marker{color:var(--red)}
+.sec-h{font-weight:900;font-stretch:88%;text-transform:uppercase;font-size:clamp(1.8rem,6vw,3rem);line-height:.95;letter-spacing:-.02em;margin:34px 0 14px}
+.sec-h em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;color:var(--red)}
+.cta{border:1px solid #5a1a16;background:linear-gradient(135deg,#2a0b09,var(--panel) 60%);border-radius:24px;padding:26px;margin-top:14px}
+.cta h2{font-weight:900;text-transform:uppercase;font-size:clamp(1.4rem,4vw,2rem);margin:0 0 8px;line-height:1}
+.cta h2 em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;color:var(--red)}
+.cta p{color:#d9d2cf;margin:0 0 14px}
+.cta .btns{display:flex;flex-wrap:wrap;gap:10px}
+.pill.wa{background:#25d366;color:#08130c}
+@media (max-width:760px){.step{grid-template-columns:1fr;padding:22px 18px;gap:18px}.after{grid-template-columns:1fr}.quick{grid-template-columns:repeat(2,1fr)}.hide-sm{display:none}}
+/* shared: footer + floating WhatsApp */
+footer.sitefoot{border-top:1px solid var(--line);padding-block:40px calc(96px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;color:var(--muted);font-size:.9rem;letter-spacing:0;text-transform:none;position:relative;z-index:1}
+footer.sitefoot .fb{font-weight:900;font-stretch:88%;font-size:1.6rem;text-transform:uppercase;letter-spacing:-.01em;color:var(--fg);text-decoration:none}
+footer.sitefoot .fb b{color:var(--red)}
+footer.sitefoot .fi{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+footer.sitefoot .fi a{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--fg);transition:border-color .15s,color .15s}
+footer.sitefoot .fi a:hover{border-color:var(--red);color:var(--red)}
+footer.sitefoot .fi svg{width:20px;height:20px}
+footer.sitefoot .fl{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:0;padding:0;list-style:none}
+footer.sitefoot .fl li{display:inline-flex;align-items:center;gap:6px}
+footer.sitefoot .fl svg{width:16px;height:16px;color:var(--red);flex:none}
+footer.sitefoot a{color:inherit}
+footer.sitefoot .fl a{text-decoration:none}
+footer.sitefoot .fl a:hover{color:var(--fg);text-decoration:underline}
+footer.sitefoot .fpol{color:var(--fg);font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;text-decoration:none;border-bottom:1px solid var(--red);padding-bottom:2px}
+footer.sitefoot small{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
+footer.sitefoot .fpols{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 22px}
+.wafab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:16;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.45);text-decoration:none;transition:transform .15s}
+.wafab:hover{transform:scale(1.06)}
+.wafab svg{width:30px;height:30px}
+.wafab.up{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+</style>
+</head>
+<body>
+<div class="bgfx" aria-hidden="true"><div class="blob"></div></div>
+<div class="strip pad">Perfumes 100% originales · Envíos a todo México (te cotizamos) · Gratis en 2 perfumes o más</div>
+<nav class="nav pad" aria-label="Principal">
+  <div class="nav-in">
+    <a href="./" aria-label="TuPlugMx inicio"><img src="assets/logo.webp" alt="TuPlugMx" width="82" height="38"></a>
+    <div class="nav-r">
+      <a class="pill ghost hide-sm" href="perfumes.html">Perfumes</a>
+      <a class="pill red" href="carrito.html">Mi pedido</a>
+    </div>
+  </div>
+</nav>
+
+<header class="pad">
+  <div class="wrap">
+    <span class="eyebrow">Cómo pedir</span>
+    <h1>Pide en <em>5 pasos.</em></h1>
+    <p>Sin registrarte y sin pagar en línea: armas tu pedido aquí y nos lo mandas por WhatsApp. Nosotros te confirmamos todo.</p>
+    <nav class="quick" aria-label="Pasos">
+      <a href="#buscar"><i>1</i><b>Busca</b></a>
+      <a href="#agregar"><i>2</i><b>Agrega</b></a>
+      <a href="#datos"><i>3–4</i><b>Tus datos</b></a>
+      <a href="#enviar"><i>5</i><b>Envía</b></a>
+    </nav>
+  </div>
+</header>
+
+<main class="pad">
+  <div class="wrap">
+<section class="step" id="buscar"><div><span class="n">1</span><h2>Busca tu <em>perfume</em></h2><p>Entra al <a class="lnk" href="perfumes.html">catálogo</a> y escribe en el buscador el nombre, la marca o el aroma que te gusta (ej. vainilla).</p><p>También puedes filtrar por tipo, para quién y marca.</p><span class="tip">¿No lo ves? Tenemos muchos más: <a href="https://wa.me/522207817553?text=Hola%20TuPlug%2C%20busco%20un%20perfume%20que%20no%20vi%20en%20el%20cat%C3%A1logo%3A%20" target="_blank" rel="noopener">pregúntanos por WhatsApp</a> y te lo cotizamos.</span></div><div class="phone"><img src="assets/como-pedir/paso-1.webp" alt="Buscador del catálogo de TuPlugMx" width="780" height="1560" loading="lazy" decoding="async"></div></section>
+<section class="step" id="agregar"><div><span class="n">2</span><h2>Agrégalo al <em>carrito</em></h2><p>Toca <b>“Agregar +”</b> en la tarjeta del perfume. Si quieres ver sus acordes y detalles primero, toca la foto y luego <b>“Agregar al carrito”</b>.</p><p>Puedes agregar varios perfumes.</p></div><div class="phone"><img src="assets/como-pedir/paso-2.webp" alt="Tarjeta de perfume con el botón Agregar" width="780" height="1560" loading="lazy" decoding="async"></div></section>
+<section class="step" id="carrito"><div><span class="n">3</span><h2>Abre tu <em>pedido</em></h2><p>Cuando termines, toca el botón rojo <b>“Carrito”</b> de abajo (o <b>“Mi pedido”</b> arriba).</p><p>Ahí revisas tus perfumes y cambias la cantidad con <b>+</b> y <b>−</b>.</p></div><div class="phone"><img src="assets/como-pedir/paso-4.webp" alt="Botón del carrito en el catálogo" width="780" height="1560" loading="lazy" decoding="async"></div></section>
+<section class="step" id="datos"><div><span class="n">4</span><h2>Llena tus <em>datos</em></h2><p>Escribe tu nombre y teléfono y elige cómo lo quieres recibir:</p><ul><li><b>Entrega en mano</b> sin costo en Plaza Las Américas (Ecatepec) o Plaza Angelópolis (Puebla).</li><li><b>Envío a domicilio</b> a todo México: llena tu dirección y código postal.</li></ul></div><div class="phone"><img src="assets/como-pedir/paso-6.webp" alt="Datos de entrega en el carrito" width="780" height="1560" loading="lazy" decoding="async"></div></section>
+<section class="step" id="enviar"><div><span class="n">5</span><h2>Envíalo por <em>WhatsApp</em></h2><p>Toca <b>“Enviar por WhatsApp”</b>: se abre nuestro chat con tu pedido ya escrito. Solo dale <b>enviar</b>.</p><span class="tip">¿Prefieres Instagram? Toca “Enviar por Instagram”, copiamos tu pedido y lo pegas en el chat.</span></div><div class="phone"><img src="assets/como-pedir/paso-7.webp" alt="Botón Enviar por WhatsApp" width="780" height="1560" loading="lazy" decoding="async"></div></section>
+
+    <h2 class="sec-h" id="despues">Después de <em>enviarlo</em></h2>
+    <div class="after">
+      <div class="c"><span class="n">6</span><h3>Te confirmamos</h3><p>Te respondemos con el precio total, la disponibilidad y, si es envío, el costo según tu código postal.</p><p><b>Envío gratis en 2 perfumes o más.</b></p></div>
+      <div class="c"><span class="n">7</span><h3>Pagas o apartas</h3><ul><li>Transferencia.</li><li>En entregas en mano también aceptamos tarjeta con Mercado Pago.</li><li>O aparta con el 50% y liquida en hasta 30 días.</li></ul></div>
+      <div class="c"><span class="n">8</span><h3>Lo recibes</h3><ul><li><b>En mano:</b> acordamos día y hora por WhatsApp.</li><li><b>Envío:</b> te mandamos tu número de guía; llega en 4 a 8 días hábiles aprox.</li><li>Te llevas tu sticker del <a class="lnk" href="politicas.html#club-plug">Club Plug 🔌</a>.</li></ul></div>
+    </div>
+    <p style="color:var(--muted);font-size:.9rem;margin:0 0 6px">Al recibir por paquetería, grábate abriendo el paquete en un solo video. Detalles en <a href="politicas.html" style="color:var(--red-soft)">políticas</a>.</p>
+
+    <div class="cta">
+      <h2>¿Listo? <em>Arma tu pedido.</em></h2>
+      <p>¿Te atoras en algún paso? Escríbenos y te ayudamos, también puedes mandarnos foto o nombre del perfume que buscas.</p>
+      <div class="btns">
+        <a class="pill red" href="perfumes.html">Ir al catálogo →</a>
+        <a class="pill wa" href="https://wa.me/522207817553?text=Hola%20TuPlugMx%2C%20vengo%20de%20la%20p%C3%A1gina%20%F0%9F%91%8B" target="_blank" rel="noopener">Ayuda por WhatsApp ↗</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="pad sitefoot">
+  <a class="fb" href="./">TuPlug<b>Mx</b></a>
+  <div class="fi">
+    <a href="https://www.instagram.com/tuplugmx" target="_blank" rel="noopener" aria-label="Instagram @tuplugmx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+    <a href="https://www.tiktok.com/@tuplug.mx" target="_blank" rel="noopener" aria-label="TikTok @tuplug.mx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6"/></svg></a>
+    <a href="https://www.facebook.com/profile.php?id=61597221561445" target="_blank" rel="noopener" aria-label="Facebook Tu Plug Mx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+    <a href="https://wa.me/522207817553" target="_blank" rel="noopener" aria-label="WhatsApp 220 781 7553"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .9c-1-.4-1.9-1.3-2.3-2.3l.9-1-1-2z"/></svg></a>
+  </div>
+  <ul class="fl">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:tuplugmx@gmail.com">tuplugmx@gmail.com</a></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .9c-1-.4-1.9-1.3-2.3-2.3l.9-1-1-2z"/></svg><a href="https://wa.me/522207817553" target="_blank" rel="noopener">220 781 7553</a></li>
+  </ul>
+  <ul class="fl">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Plaza Las Américas, Ecatepec</li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Plaza Angelópolis, Puebla</li>
+  </ul>
+  <div class="fpols"><a class="fpol" href="como-pedir.html">Cómo pedir</a><a class="fpol" href="politicas.html">Políticas y preguntas frecuentes</a></div>
+  <small>© 2026 TuPlugMx</small>
+</footer>
+<a class="wafab" href="https://wa.me/522207817553?text=Hola%20TuPlugMx%2C%20vengo%20de%20la%20p%C3%A1gina%20%F0%9F%91%8B" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg></a>
+</body>
+</html>
